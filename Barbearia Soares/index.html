@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Soares | Estilo & Tradição</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Bebas+Neue&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+  <!-- 🔧 logo-soares.png deve estar na mesma pasta -->
+  <img
+    src="img/logo-sem fundo.png"
+    alt="Barbearia Soares"
+    class="loader-logo"
+    style="width:160px;height:auto;animation:loader-pulse 1.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 20px rgba(201,168,76,0.5));"
+  >
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+  <div class="loader-text">Preparando seu estilo...</div>
+</div>
+
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-icon" style="border:none;background:transparent;width:52px;height:52px;">
+      <img
+        src="img/logo-sem fundo.png"
+        alt="Barbearia Soares"
+        style="width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 6px rgba(201,168,76,0.4));"
+      >
+    </div>
+  </a>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#horarios">Horários</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+    <li><a href="#agendar" class="nav-cta">Agendar</a></li>
+  </ul>
+
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+    <i class="fas fa-bars" id="menu-icon"></i>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pole"></div>
+  <div class="hero-dots"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag"><span>Tradição & Estilo</span></div>
+
+    <h1 class="hero-title">
+      <span class="hero-title-line"><span class="hero-title-inner">Barbearia</span></span>
+      <span class="hero-title-line"><span class="hero-title-inner">Soares</span></span>
+      <span class="hero-title-line">
+        <span class="hero-title-inner" style="font-size:0.45em;letter-spacing:0.15em;color:rgba(245,240,232,0.5);font-family:'Montserrat',sans-serif;font-weight:300;">
+          Estilo que fala por você
+        </span>
+      </span>
+    </h1>
+
+    <!-- 🔧 EDITE: Slogan / descrição breve -->
+    <p class="hero-sub">
+      Sua aparência é o seu cartão de visita. Na nossa barbearia, cada detalhe é trabalhado
+      com precisão, cuidado e tradição para que você saia como um novo homem.
+    </p>
+
+    <div class="hero-actions">
+      </a>
+    </div>
+  </div>
+
+  <!-- 🔧 EDITE: Substitua pelo caminho da foto do barbeiro/barbearia -->
+  <div class="hero-image-area">
+    <div class="hero-img-frame">
+      <img src="img/perfil.jpeg" alt="Barbeiro" class="hero-img-placeholder">
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-item reveal">
+      <!-- 🔧 EDITE: Número de clientes -->
+      <div class="stat-number">+300</div>
+      <div class="stat-label">Clientes<br>Satisfeitos</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:0.1s">
+      <!-- 🔧 EDITE: Anos de experiência -->
+      <div class="stat-number">8+</div>
+      <div class="stat-label">Anos de<br>Experiência</div>
+    </div>
+    <div class="stat-item reveal" style="transition-delay:0.2s">
+      <!-- 🔧 EDITE: Quantidade de estilos -->
+      <div class="stat-number">15+</div>
+      <div class="stat-label">Estilos<br>Diferentes</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVIÇOS ===== -->
+<section id="servicos">
+  <span class="section-tag reveal">O Que Oferecemos</span>
+  <h2 class="section-title reveal">Nossos <em>Serviços</em></h2>
+  <p class="section-desc reveal">
+    Cada serviço é realizado com máxima atenção aos detalhes, produtos de qualidade
+    e técnicas modernas combinadas com a tradição de uma boa barbearia.
+  </p>
+
+  <!-- 🔧 EDITE: Nomes, descrições e preços dos serviços -->
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon"><i class="fas fa-cut"></i></div>
+      <div class="service-name">Corte Clássico</div>
+      <div class="service-desc">Corte tradicional executado com tesoura e máquina. Inclui finalização e penteado.</div>
+      <div class="service-price">R$ <span>35</span><small>,00</small></div>
+    </div>
+
+    <div class="service-card reveal" style="transition-delay:0.1s">
+      <div class="service-badge">Popular</div>
+      <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+      <div class="service-name">Corte + Barba</div>
+      <div class="service-desc">Combo completo: corte de cabelo + barba feita com navalha.</div>
+      <div class="service-price">R$ <span>60</span><small>,00</small></div>
+    </div>
+
+    <div class="service-card reveal" style="transition-delay:0.2s">
+      <div class="service-icon"><i class="fas fa-fire"></i></div>
+      <div class="service-name">Barba Completa</div>
+      <div class="service-desc">Modelagem, aparação e finalização com Navalha.</div>
+      <div class="service-price">R$ <span>25</span><small>,00</small></div>
+    </div>
+
+    <div class="service-card reveal" style="transition-delay:0.5s">
+      <div class="service-icon"><i class="fas fa-crown"></i></div>
+      <div class="service-name">Pacote VIP</div>
+      <div class="service-desc">Corte + Barba + Sobrancelha. A experiência completa da barbearia.</div>
+      <div class="service-price">R$ <span>70</span><small>,00</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOBRE ===== -->
+<section id="sobre">
+  <div class="about-grid">
+
+    <div class="about-image-wrap reveal-left">
+      <div class="about-img-main">
+        <img src="img/perfil.jpeg" alt="barbeiro soares">
+      </div>
+      <div class="about-frame-accent"></div>
+      <div class="about-frame-accent2"></div>
+      <div class="about-badge">
+        <!-- 🔧 EDITE: Anos de experiência -->
+        <strong>8+</strong>
+        Anos de<br>Experiência
+      </div>
+    </div>
+
+    <div class="about-content reveal-right">
+      <span class="section-tag">Sobre o Profissional</span>
+      <!-- 🔧 EDITE: Nome do barbeiro no título -->
+      <h2 class="section-title">Conheça seu<br><em>Barbeiro</em></h2>
+
+    <div class="placeholder-text">
+    <p>
+     Meu nome é Claudio Soares, tenho 39 anos e sou natural de Sirinhaém (PE). Minha história na barbearia começou cedo, aos 12 anos, quando comecei a cortar meu próprio cabelo por necessidade. Aos poucos, passei a atender familiares e vizinhos, sendo recompensado com pequenas moedas ou até frutas da região.
+    </p>
+    <p>
+       Após um período longe da profissão, decidi recomeçar e abri minha primeira barbearia, onde adquiri muito aprendizado e me aperfeiçoei com cursos e prática. Hoje, em Santa Catarina, após experiências em outras áreas, encontrei novamente meu propósito e abri minha segunda barbearia, que vem crescendo a cada dia.
+    </p>
+    <p>
+       Sou casado, pai de dois filhos, e encontro na minha família a maior motivação para evoluir e entregar sempre o melhor em cada atendimento.
+    </p>
+      </div>
+        </div>
+      <a href="#" class="btn-primary agendar-wa" onclick="agendarWhatsApp(event)"
+         style="display:inline-flex;align-items:center;gap:10px;text-decoration:none;">
+        <span><i class="fab fa-whatsapp"></i> &nbsp;Agendar com o Barbeiro</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== GALERIA ===== -->
+<section id="galeria">
+  <span class="section-tag reveal">Nossos Trabalhos</span>
+  <h2 class="section-title reveal">Galeria de <em>Estilos</em></h2>
+  <p class="section-desc reveal">Cada trabalho é único. Veja alguns dos estilos realizados por nossa equipe.</p>
+
+  <!-- 🔧 EDITE: Substitua os placeholders por imagens reais dos trabalhos -->
+  <!-- Exemplo: <img src="corte1.jpg" alt="Corte 1" style="width:100%;height:100%;object-fit:cover;"> -->
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="img/corte 1.jpeg" alt="Corte 1" style="width:100%;height:100%;object-fit:cover;">
+      <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="img/corte 3.jpeg" alt="Corte 1" style="width:100%;height:100%;object-fit:cover;">
+      <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="img/corte 2.jpeg" alt="Corte 1" style="width:100%;height:100%;object-fit:cover;">
+      <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="img/corte 4.JPG" alt="Corte 1" style="width:100%;height:100%;object-fit:cover;">
+      <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+    </div>
+    <div class="gallery-item">
+      <img src="img/corte 5.jpeg" alt="Corte 1" style="width:100%;height:100%;object-fit:cover;">
+      <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS ===== -->
+<section id="depoimentos">
+  <span class="section-tag reveal">O Que Dizem Nossos Clientes</span>
+  <h2 class="section-title reveal"><em>Depoimentos</em></h2>
+  <p class="section-desc reveal">A opinião de quem já passou pela nossa cadeira é o nosso maior orgulho.</p>
+
+  <!-- 🔧 EDITE: Adicione depoimentos reais de clientes -->
+  <div class="testimonials-grid">
+    <div class="testimonial-card reveal">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">Excelente profissional, barbeiro muito íntegro e educado, Além de ótimo corte,boas conversas e ambiente com boas energias e positividade! Recomendo muito.
+Tipo de cabelo
+Corte e barbas com ótimos parâmetros!</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+        <div>
+          <div class="testimonial-name">Matriz Filial</div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal" style="transition-delay:0.15s">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">Muito bom, ótimo profissional nota 10 . Recomendo 👏👏👏</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+        <div>
+          <div class="testimonial-name">Alex FD</div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card reveal" style="transition-delay:0.3s">
+      <div class="testimonial-quote">"</div>
+      <p class="testimonial-text">Barbearia com ótimo atendimento, ambiente aconchegante! Indico de olhos fechados!!!</p>
+      <div class="testimonial-author">
+        <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+        <div>
+          <div class="testimonial-name">Igor Rossiny</div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== AGENDAR CTA ===== -->
+<section id="agendar">
+  <div style="position:relative;z-index:1;">
+    <span class="section-tag reveal">Pronto para se Transformar?</span>
+    <h2 class="section-title reveal">Agende seu <em>Horário</em></h2>
+    <p class="schedule-highlight reveal">Atendimento rápido e sem filas · Reserve o seu horário agora</p>
+    <div class="schedule-actions reveal">
+      <a href="#" class="whatsapp-big-btn agendar-wa" onclick="agendarWhatsApp(event)">
+        <i class="fab fa-whatsapp" style="font-size:1.4rem;"></i>
+        Agendar pelo WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HORÁRIOS ===== -->
+<section id="horarios">
+  <span class="section-tag reveal">Estamos Aqui</span>
+  <h2 class="section-title reveal">Horários & <em>Contato</em></h2>
+
+  <div class="hours-grid">
+    <!-- 🔧 EDITE: Horários de funcionamento -->
+    <div class="hours-table reveal-left">
+      <div class="hours-row"><span class="hours-day">Segunda-Feira</span><span class="hours-time">09:00 – 19:00</span></div>
+      <div class="hours-row"><span class="hours-day">Terça-Feira</span><span class="hours-time">09:00 – 19:00</span></div>
+      <div class="hours-row"><span class="hours-day">Quarta-Feira</span><span class="hours-time">09:00 – 19:00</span></div>
+      <div class="hours-row"><span class="hours-day">Quinta-Feira</span><span class="hours-time">09:00 – 19:00</span></div>
+      <div class="hours-row"><span class="hours-day">Sexta-Feira</span><span class="hours-time">09:00 – 20:00</span></div>
+      <div class="hours-row"><span class="hours-day">Sábado</span><span class="hours-time">08:00 – 17:00</span></div>
+      <div class="hours-row"><span class="hours-day">Domingo</span><span class="hours-closed">Fechado</span></div>
+    </div>
+
+    <!-- 🔧 EDITE: Informações de contato -->
+    <div class="contact-info reveal-right">
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <div>
+          <div class="contact-label">WhatsApp</div>
+          <div class="contact-value">
+            <a href="https://wa.me/5547999302983" target="_blank">(47) 99930-2983</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div>
+          <div class="contact-label">Endereço</div>
+          <!-- 🔧 EDITE: Endereço completo -->
+          <div class="contact-value">Rua Francisco Panstein, 356 -<br>João Pessoa, Jaraguá do Sul - SC, 89257-540</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <div class="contact-label">E-mail</div>
+          <!-- 🔧 EDITE: E-mail de contato -->
+          <div class="contact-value"><a href="mailto:contato@barbearia.com">claudiosoaresmh@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+        <div>
+          <div class="contact-label">Instagram</div>
+          <!-- 🔧 EDITE: @ do Instagram -->
+          <div class="contact-value">
+            <a href="https://instagram.com/suabarbearia" target="_blank">@Barbearia_soares</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOCALIZAÇÃO ===== -->
+<section id="localizacao">
+  <span class="section-tag reveal">Onde Estamos</span>
+  <h2 class="section-title reveal">Nossa <em>Localização</em></h2>
+
+  <div class="location-wrap reveal">
+    <div class="map-container">
+      <!--
+        🔧 EDITE: Para adicionar o mapa real, substitua o conteúdo abaixo por um iframe do Google Maps.
+        1. Acesse maps.google.com e pesquise seu endereço
+        2. Clique em "Compartilhar" > "Incorporar um mapa"
+        3. Copie o <iframe> gerado e cole aqui no lugar desta div.map-overlay
+
+        Exemplo:
+        <iframe
+          src="https://www.google.com/maps/embed?pb=..."
+          width="100%" height="420" style="border:0;"
+          allowfullscreen loading="lazy">
+        </iframe>
+      -->
+      <div class="map-overlay">
+        <i class="fas fa-map-marked-alt map-placeholder-icon"></i>
+        <div class="map-placeholder-text">Mapa da Localização</div>
+        <!-- 🔧 EDITE: Endereço exibido -->
+        <div class="map-placeholder-sub">Rua Francisco Panstein, 356 -<br>João Pessoa, Jaraguá do Sul - SC, 89257-540</div>
+        <!-- 🔧 EDITE: Link do Google Maps da sua barbearia -->
+        <a href="https://www.google.com/maps/place/Barbearia+Soares/@-26.4459373,-49.0665457,15z/data=!4m14!1m7!3m6!1s0x94de95c10fe647af:0x70b1d64103dfd478!2sBarbearia+Soares!8m2!3d-26.4459227!4d-49.0636473!16s%2Fg%2F11z569f421!3m5!1s0x94de95c10fe647af:0x70b1d64103dfd478!8m2!3d-26.4459227!4d-49.0636473!16s%2Fg%2F11z569f421?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDQyMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="map-link">
+          <i class="fas fa-directions"></i> Ver no Google Maps
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOTÕES FLUTUANTES — REDES SOCIAIS ===== -->
+<!-- 🔧 EDITE: Links do Facebook e Instagram -->
+<div class="floating-social">
+  <a href="" target="_blank" class="float-btn float-fb" data-tip="Facebook">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+  <a href="https://www.instagram.com/barbeariaclaudiosoares?igsh=MTR4ODllcnRja2VjMg%3D%3D&utm_source=qr" target="_blank" class="float-btn float-ig" data-tip="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+</div>
+
+<!-- Botão WhatsApp flutuante -->
+<!-- 🔧 EDITE: O número é configurado em script.js (variável WHATSAPP_NUMBER) -->
+<a href="#" class="float-wa agendar-wa" onclick="agendarWhatsApp(event)" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <a href="#hero" class="nav-logo">
+        <div class="nav-logo-icon" style="border:none;background:transparent;width:52px;height:52px;">
+          <img
+            src="img/logo-sem fundo.png"
+            alt="Barbearia Soares"
+            style="width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 6px rgba(201,168,76,0.4));"
+          >
+        </div>
+        <div class="nav-logo-text">
+          Barbearia<br>
+          <span>Soares</span>
+        </div>
+      </a>
+      <!-- 🔧 EDITE: Descrição curta no footer -->
+      <p class="footer-bio" style="margin-top:1rem;">
+        Tradição, qualidade e estilo em cada corte. Aqui, você não é apenas um cliente — é parte da nossa família.
+      </p>
+      <!-- 🔧 EDITE: Links das redes sociais -->
+      <div class="footer-socials">
+        <a href="https://wa.me/5547999302983" target="_blank" class="footer-social" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https:" target="_blank" class="footer-social" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/barbeariaclaudiosoares?igsh=MTR4ODllcnRja2VjMg%3D%3D&utm_source=qr" target="_blank" class="footer-social" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Navegação</h4>
+      <ul class="footer-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#horarios">Horários</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Serviços</h4>
+      <ul class="footer-links">
+        <li><a href="#servicos">Corte Clássico</a></li>
+        <li><a href="#servicos">Corte + Barba</a></li>
+        <li><a href="#servicos">Barba Completa</a></li>
+        <li><a href="#servicos">Hidratação</a></li>
+        <li><a href="#servicos">Coloração</a></li>
+        <li><a href="#servicos">Pacote VIP</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <!-- 🔧 EDITE: Ano atual -->
+    <div class="footer-copy">© 2025 Barbearia Soares. Todos os direitos reservados.</div>
+
+    <!-- 🔧 EDITE: Seu nome e link do seu portfólio -->
+    <div class="footer-dev">
+      <i class="fas fa-code" style="color:var(--gold);"></i>
+      Desenvolvido por
+      <a href="https://seuportfolio.com" target="_blank" rel="noopener">Markin Ferreira</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="script.js"></script>
+
+</body>
+</html>
